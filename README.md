@@ -1033,15 +1033,6 @@ This analysis provides a foundational understanding of key U.S. banking and econ
 
 ---
 
-## Author
-
-This project was developed by: **[Son (David) Nguyen](https://sonnguyenhoang.com)**
-
-- Currently a Software Engineer and Computer Science student at the University of North Carolina at Chapel Hill.
-- [LinkedIn](https://www.linkedin.com/in/hoangsonw/)
-- [GitHub](https://github.com/hoangsonww)
-- [Portfolio](https://sonnguyenhoang.com)
-
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
