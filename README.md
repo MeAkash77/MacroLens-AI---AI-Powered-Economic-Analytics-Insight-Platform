@@ -100,7 +100,7 @@ Below are the technical specifications of the application:
 ### Clone the repository
 
 ```bash
-git clone https://github.com/hoangsonww/FRED-Data-Analysis.git
+git clone https://github.com/MeAkash77/MacroLens-AI-AI-Powered-Economic-Analytics-Insight-Platform.git
 cd FRED-Data-Analysis
 ```
 
